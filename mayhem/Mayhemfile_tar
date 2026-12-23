@@ -1,0 +1,9 @@
+project: savantenvs/RetrOS-32
+target: tar
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/tar/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_tar
+    libfuzzer: true
+    timeout: 5

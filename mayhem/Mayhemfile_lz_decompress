@@ -1,0 +1,9 @@
+project: savantenvs/RetrOS-32
+target: lz_decompress
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/lz_decompress/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_lz_decompress
+    libfuzzer: true
+    timeout: 5

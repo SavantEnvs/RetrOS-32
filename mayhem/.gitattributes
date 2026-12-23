@@ -1,0 +1,2 @@
+# seeds are raw protocol bytes (CRLF): never normalize them
+*/testsuite/* -text
